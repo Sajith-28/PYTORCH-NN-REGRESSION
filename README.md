@@ -1,4 +1,4 @@
-# Developing a Neural Network Regression Model using PyTorch
+# EXP 01 : Developing a Neural Network Regression Model using PyTorch
 
 ## Aim
 
